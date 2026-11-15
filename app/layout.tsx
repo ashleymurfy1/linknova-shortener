@@ -1,4 +1,5 @@
 import './globals.css';
+import Script from 'next/script';
 
 export const metadata = {
   title: 'LinkNova Shortener',
@@ -15,13 +16,18 @@ export default function RootLayout({
       <head>
         {/* Kode Verifikasi Monetag */}
         <meta name="monetag" content="1815ccd911d4ee6734066164a07676a8" />
-
-        {/* Skrip Iklan Popunder Adsterra */}
-        <script src="https://pl31879658.profitablerateecpnetwork.com/4f/bf/91/4fbf91988c1f25c73884bb487ee94.js"></script>
       </head>
       <body>
+        {/* Skrip Iklan Onclick (Popunder) Monetag */}
+        <Script id="monetag-onclick" strategy="afterInteractive">
+          {`(function(s){s.dataset.zone='12270524',s.src='https://al5sm.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))`}
+        </Script>
+
         {/* Skrip Iklan Social Bar Adsterra */}
-        <script data-cfasync="false" src="https://brijmohan.org/14/61369f51f53aa1b77e21533250f4ac18.async"></script>
+        <script
+          data-cfasync="false"
+          src="https://brijmohan.org/14/61369f51f53aa1b77e21533250f4ac18.async"
+        ></script>
 
         {children}
       </body>
