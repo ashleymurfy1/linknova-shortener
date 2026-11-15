@@ -45,8 +45,8 @@ export default function Home() {
         <div style={{ backgroundColor: '#0f172a', minHeight: '100vh', display: 'flex', justifyContent: 'center', alignItems: 'center', fontFamily: "'Segoe UI', Arial, sans-serif", padding: '20px' }}>
             <div style={{ background: '#ffffff', width: '100%', maxWidth: '480px', padding: '35px', borderRadius: '16px', boxShadow: '0 20px 25px rgba(0,0,0,0.3)' }}>
                 <div style={{ textAlign: 'center', marginBottom: '25px' }}>
-                    <h1 style={{ color: '#0f172a', fontSize: '24px', fontWeight: '800', marginBottom: '6px' }}>LinkNova Admin</h1>
-                    <p style={{ color: '#64748b', fontSize: '13px' }}>Buat tautan pendek publik ala Ouo.io</p>
+                    <h1 style={{ color: '#0f172a', fontSize: '24px', fontWeight: '800', marginBottom: '6px' }}></h1>
+                    <p style={{ color: '#64748b', fontSize: '13px' }}></p>
                 </div>
 
                 <form onSubmit={handleCreateShortLink}>
