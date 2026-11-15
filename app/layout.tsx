@@ -23,11 +23,10 @@ export default function RootLayout({
           {`(function(s){s.dataset.zone='12270524',s.src='https://al5sm.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))`}
         </Script>
 
-        {/* Skrip Iklan Social Bar Adsterra */}
-        <script
-          data-cfasync="false"
-          src="https://brijmohan.org/14/61369f51f53aa1b77e21533250f4ac18.async"
-        ></script>
+        {/* Skrip Iklan In-Page Push Monetag */}
+        <Script id="monetag-inpage-push" strategy="afterInteractive">
+          {`(function(s){s.dataset.zone='12270547',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))`}
+        </Script>
 
         {children}
       </body>
